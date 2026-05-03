@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLER | Luxury Redefined</title>
+    <meta name="description" content="VOLER - Modern minimalist clothing for the contemporary wardrobe. Luxury redefined through architectural lines and natural fabrics.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/jpg" href="fonts%20v%20_%20VOLER%20Luxury_%20%20Redefined_.jpg">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <img src="fonts%20v%20_%20VOLER%20Luxury_%20%20Redefined_.jpg" alt="VOLER Logo" class="nav-logo">
+        </div>
+        <div class="nav-links">
+            <a href="#shop">Shop All</a>
+            <a href="#new">New Arrivals</a>
+            <a href="#about">Our Story</a>
+        </div>
+        <div class="nav-icons">
+            <div class="search-btn">🔍</div>
+            <div class="cart-btn" id="cartTrigger">
+                👜 <span class="cart-count">0</span>
+            </div>
+            <div class="menu-btn" id="menuTrigger">☰</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">Limited Edition</span>
+            <h1>Elegance in Simplicity.</h1>
+            <p style="margin-bottom: 2.5rem; font-size: 1.1rem; color: #555;">Discover our Spring/Summer 2026 Collection, where architectural lines meet natural fabrics.</p>
+            <a href="#shop" class="cta-btn">Shop Collection</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop" alt="Fashion Hero" class="hero-image">
+    </header>
+
+    <!-- Featured Products -->
+    <section class="section" id="shop">
+        <div class="section-header">
+            <h2>The Essentials</h2>
+            <p>Curated pieces for a timeless wardrobe.</p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be dynamically injected by app.js -->
+        </div>
+    </section>
+
+    <!-- Cart Drawer -->
+    <div class="overlay" id="overlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Bag</h3>
+            <div class="close-cart" id="closeCart">&times;</div>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cartTotalValue">0.00 DZD</span>
+            </div>
+            <button class="checkout-btn" id="checkoutTrigger">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="checkout-modal" id="checkoutModal">
+        <div class="checkout-content">
+            <div class="checkout-header">
+                <h3>Order Information</h3>
+                <div class="close-modal" id="closeModal">&times;</div>
+            </div>
+            <form id="orderForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" id="firstName" required placeholder="John">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" id="lastName" required placeholder="Doe">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>State (Wilaya)</label>
+                    <select id="state" required>
+                        <option value="" disabled selected>اختر ولايتك</option>
+                        <option value="Adrar">01 - أدرار</option>
+                        <option value="Chlef">02 - الشلف</option>
+                        <option value="Laghouat">03 - الأغواط</option>
+                        <option value="Oum El Bouaghi">04 - أم البواقي</option>
+                        <option value="Batna">05 - باتنة</option>
+                        <option value="Béjaïa">06 - بجاية</option>
+                        <option value="Biskra">07 - بسكرة</option>
+                        <option value="Béchar">08 - بشار</option>
+                        <option value="Blida">09 - البليدة</option>
+                        <option value="Bouira">10 - البويرة</option>
+                        <option value="Tamanrasset">11 - تمنراست</option>
+                        <option value="Tébessa">12 - تبسة</option>
+                        <option value="Tlemcen">13 - تلمسان</option>
+                        <option value="Tiaret">14 - تيارت</option>
+                        <option value="Tizi Ouzou">15 - تيزي وزو</option>
+                        <option value="Algiers">16 - الجزائر</option>
+                        <option value="Djelfa">17 - الجلفة</option>
+                        <option value="Jijel">18 - جيجل</option>
+                        <option value="Sétif">19 - سطيف</option>
+                        <option value="Saïda">20 - سعيدة</option>
+                        <option value="Skikda">21 - سكيكدة</option>
+                        <option value="Sidi Bel Abbès">22 - سيدي بلعباس</option>
+                        <option value="Annaba">23 - عنابة</option>
+                        <option value="Guelma">24 - قالمة</option>
+                        <option value="Constantine">25 - قسنطينة</option>
+                        <option value="Médéa">26 - المدية</option>
+                        <option value="Mostaganem">27 - مستغانم</option>
+                        <option value="M'Sila">28 - المسييلة</option>
+                        <option value="Mascara">29 - معسكر</option>
+                        <option value="Ouargla">30 - ورقلة</option>
+                        <option value="Oran">31 - وهران</option>
+                        <option value="El Bayadh">32 - البيض</option>
+                        <option value="Illizi">33 - إليزي</option>
+                        <option value="Bordj Bou Arreridj">34 - برج بوعريريج</option>
+                        <option value="Boumerdès">35 - بومرداس</option>
+                        <option value="El Tarf">36 - الطارف</option>
+                        <option value="Tindouf">37 - تندوف</option>
+                        <option value="Tissemsilt">38 - تيسمسيلت</option>
+                        <option value="El Oued">39 - الوادي</option>
+                        <option value="Khenchela">40 - خنشلة</option>
+                        <option value="Souk Ahras">41 - سوق أهراس</option>
+                        <option value="Tipaza">42 - تيبازة</option>
+                        <option value="Mila">43 - ميلة</option>
+                        <option value="Aïn Defla">44 - عين الدفلى</option>
+                        <option value="Naâma">45 - النعامة</option>
+                        <option value="Aïn Témouchent">46 - عين تموشنت</option>
+                        <option value="Ghardaïa">47 - غرداية</option>
+                        <option value="Relizane">48 - غليزان</option>
+                        <option value="Timimoun">49 - تيميمون</option>
+                        <option value="Bordj Badji Mokhtar">50 - برج باجي مختار</option>
+                        <option value="Ouled Djellal">51 - أولاد جلال</option>
+                        <option value="Béni Abbès">52 - بني عباس</option>
+                        <option value="In Salah">53 - عين صالح</option>
+                        <option value="In Guezzam">54 - عين قزام</option>
+                        <option value="Touggourt">55 - تقرت</option>
+                        <option value="Djanet">56 - جانت</option>
+                        <option value="El M'Ghair">57 - المغير</option>
+                        <option value="El Meniaa">58 - المنيعة</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" required placeholder="05/06/07XXXXXXXX" pattern="(05|06|07)[0-9]{8}" title="Please enter a valid Algerian phone number (e.g., 0512345678)">
+                </div>
+                <div class="order-summary-mini">
+                    <p>Total Amount: <span id="summaryTotal">0.00 DZD</span></p>
+                </div>
+                <button type="submit" class="place-order-btn">Confirm Order</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="toast" id="successToast">Order placed successfully!</div>
+
+    <!-- Product Details Modal -->
+    <div class="product-modal" id="productDetailModal">
+        <div class="back-btn" id="closeProductModal">←</div>
+        <div class="product-detail-content">
+            <div class="product-detail-grid" id="productDetailGrid">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section" id="about" style="background: #1A1A1A; color: #F9F8F6;">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <span style="color: var(--accent-color); text-transform: uppercase; letter-spacing: 3px; font-size: 0.8rem;">Our Philosophy</span>
+            <h2 style="font-size: 3rem; margin: 1.5rem 0; color: #fff;">Conscious Craftsmanship.</h2>
+            <p style="font-size: 1.2rem; opacity: 0.8; line-height: 1.8;">At VANTAGE, we believe in the power of less. Every garment is designed with a focus on longevity, utilizing the world's finest organic materials and ethical manufacturing processes.</p>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <footer style="padding: 5rem 5%; background: var(--surface-color); border-top: 1px solid var(--border-color);">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem;">
+            <div>
+                <div class="logo" style="margin-bottom: 1.5rem;">
+                    <img src="fonts%20v%20_%20VOLER%20Luxury_%20%20Redefined_.jpg" alt="VOLER Logo" style="height: 35px; filter: brightness(0) invert(1);">
+                </div>
+                <p style="color: #666; font-size: 0.9rem;">Modern essentials for the contemporary wardrobe.</p>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px;">Shop</h4>
+                <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.8rem; font-size: 0.9rem; color: #666;">
+                    <li>New Arrivals</li>
+                    <li>Best Sellers</li>
+                    <li>Accessories</li>
+                </ul>
+            </div>
+            <div>
+                <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px;">Stay Updated</h4>
+                <p style="font-size: 0.9rem; color: #666; margin-bottom: 1rem;">Join our community for exclusive previews.</p>
+                <div style="display: flex; gap: 0.5rem;">
+                    <input type="email" placeholder="Your email" style="padding: 0.8rem; border: 1px solid var(--border-color); flex: 1; font-family: inherit;">
+                    <button style="padding: 0.8rem 1.5rem; background: var(--text-color); color: white; border: none; cursor: pointer; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 1px;">Join</button>
+                </div>
+            </div>
+        </div>
+        <div style="margin-top: 5rem; padding-top: 2rem; border-top: 1px solid var(--border-color); text-align: center; font-size: 0.8rem; color: #999;">
+            &copy; 2026 VOLER. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
